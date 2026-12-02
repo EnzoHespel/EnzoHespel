@@ -1,4 +1,4 @@
-<a href="https://the-flux.app"><img src="assets/header-soie.svg" width="100%" alt="Enzo Hespel, développeur à Lyon. Je construis Flux : ta journée de dev, dans l'ordre." /></a>
+<a href="https://the-flux.app"><img src="assets/header-soie.svg" width="100%" alt="Enzo Hespel, développeur freelance à Lyon. Je construis Flux : ta journée de dev, dans l'ordre." /></a>
 
 ## <img src="assets/flux-icon.svg" width="30" align="top" alt="" /> [Flux](https://the-flux.app)
 
@@ -12,6 +12,20 @@ Flux range ta journée de dev dans l'ordre où la traiter : tes PR GitHub, tes t
 <br />
 
 <a href="https://the-flux.app"><img src="assets/flux-demo.webp" width="100%" alt="Démo de Flux : la file, Mes PR et la Journée" /></a>
+
+## Travaillons ensemble
+
+Je conçois et je développe des apps web et mobiles, de l'idée à la mise en ligne, et j'intègre l'IA là où elle sert vraiment. Flux en est la preuve : une app macOS complète, de l'interface au site de lancement.
+
+- **Apps web** · React, Next.js, Svelte, NestJS
+- **Apps mobiles** · React Native
+- **Produits avec de l'IA** · LLM, recherche en langage naturel, rédaction assistée
+- **Apps macOS** · Swift, Electron
+
+<p>
+  <a href="https://www.enzohespel.com/travailler-ensemble"><img src="https://img.shields.io/badge/Parler_de_mon_projet_%E2%86%92-5a3ee0?style=for-the-badge" alt="Parler de mon projet" /></a>
+  <a href="https://calendly.com/enzohespel"><img src="https://img.shields.io/badge/Prendre_un_call-1b1530?style=for-the-badge&logo=calendly&logoColor=white" alt="Prendre un call" /></a>
+</p>
 
 ## Et aussi
 
@@ -44,4 +58,4 @@ Vois où ton site se classe sur Google pour tes mots-clés, à partir de **tes p
 
 <img src="https://skillicons.dev/icons?i=ts,js,react,svelte,electron,nodejs,swift,vite,css,git,figma&perline=11" alt="TypeScript, JavaScript, React, Svelte, Electron, Node.js, Swift, Vite, CSS, Git, Figma" />
 
-<sub>Lyon · [the-flux.app](https://the-flux.app)</sub>
+<sub>Lyon · [enzohespel.com](https://www.enzohespel.com) · [the-flux.app](https://the-flux.app)</sub>
