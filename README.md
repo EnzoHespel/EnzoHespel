@@ -1,25 +1,17 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:7C5CFF,100:00C2FF&text=Enzo%20Hespel&fontColor=ffffff&fontSize=60&fontAlignY=38&desc=Je%20fabrique%20les%20outils%20que%20j'aurais%20voulu%20avoir&descAlignY=60&descSize=18&animation=fadeIn" />
+<a href="https://the-flux.app"><img src="assets/header-soie.svg" width="100%" alt="Enzo Hespel, développeur à Lyon. Je construis Flux : ta journée de dev, dans l'ordre." /></a>
 
-<div align="center">
+## <img src="assets/flux-icon.svg" width="30" align="top" alt="" /> [Flux](https://the-flux.app)
 
-**Développeur à Lyon.** Je fais des apps web, mobile et macOS, et des outils qui font gagner du temps au quotidien.
+Flux range ta journée de dev dans l'ordre où la traiter : tes PR GitHub, tes tickets Jira ou Linear et tes réunions, sur une seule file. Un clic ouvre un thread Claude Code sur le bon dépôt, avec un brief.
 
-</div>
-
-<br />
-
-## <img src="https://raw.githubusercontent.com/EnzoHespel/Flux/main/build/icon.png" width="30" align="top" /> [Flux](https://github.com/EnzoHespel/Flux)
-
-Le poste de pilotage de ma journée de dev. Flux rassemble mes PR GitHub, mes tickets Jira/Linear et mon agenda, et me montre **une seule chose : ce qui m'attend maintenant**, dans l'ordre où le traiter. Un clic lance une session Claude Code sur le bon dépôt et la bonne branche.
-
-<a href="https://github.com/EnzoHespel/Flux"><img src="assets/flux-demo.webp" width="100%" alt="Démo de Flux : la file, Mes PR et la Journée" /></a>
-
-![macOS](https://img.shields.io/badge/macOS-000?style=flat-square&logo=apple&logoColor=white)
-![Electron](https://img.shields.io/badge/Electron-2B2E3A?style=flat-square&logo=electron&logoColor=9FEAF9)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+<p>
+  <a href="https://the-flux.app"><img src="https://img.shields.io/badge/D%C3%A9couvrir_Flux_%E2%86%92-5a3ee0?style=for-the-badge" alt="Découvrir Flux" /></a>
+  <img src="https://img.shields.io/badge/macOS_%C2%B7_acc%C3%A8s_anticip%C3%A9-1b1530?style=for-the-badge&logo=apple&logoColor=white" alt="macOS, accès anticipé" />
+</p>
 
 <br />
+
+<a href="https://the-flux.app"><img src="assets/flux-demo.webp" width="100%" alt="Démo de Flux : la file, Mes PR et la Journée" /></a>
 
 ## Et aussi
 
@@ -27,9 +19,9 @@ Le poste de pilotage de ma journée de dev. Flux rassemble mes PR GitHub, mes ti
 <tr>
 <td width="50%" valign="top">
 
-### ✍️ [Correcteur](https://github.com/EnzoHespel/corrector)
+### [Correcteur](https://github.com/EnzoHespel/corrector)
 
-Une app de barre de menus macOS pour ceux qui tapent trop vite. Quand tu t'arrêtes d'écrire, elle corrige l'orthographe, la grammaire et les accords **sans jamais reformuler**. Ça marche dans Mail, Slack, WhatsApp, Gmail…
+Une app de barre de menus macOS pour ceux qui tapent trop vite. Quand tu t'arrêtes d'écrire, elle corrige l'orthographe, la grammaire et les accords **sans jamais reformuler**.
 
 ![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
 ![macOS](https://img.shields.io/badge/macOS-000?style=flat-square&logo=apple&logoColor=white)
@@ -37,23 +29,19 @@ Une app de barre de menus macOS pour ceux qui tapent trop vite. Quand tu t'arrê
 </td>
 <td width="50%" valign="top">
 
-### 📈 [seo-rank](https://github.com/EnzoHespel/seo-rank)
+### [seo-rank](https://github.com/EnzoHespel/seo-rank)
 
-Vois où ton site se classe sur Google pour tes mots-clés, à partir de **tes propres données Search Console**. Pas de scraping ni d'abonnement SaaS, et **zéro dépendance** : `git clone` puis c'est parti.
+Vois où ton site se classe sur Google pour tes mots-clés, à partir de **tes propres données Search Console**. Zéro dépendance : `git clone` puis c'est parti.
 
+![Svelte](https://img.shields.io/badge/Svelte-FF3E00?style=flat-square&logo=svelte&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
 </td>
 </tr>
 </table>
 
-<br />
-
 ## Stack
 
-<img src="https://skillicons.dev/icons?i=ts,js,react,electron,nodejs,swift,vite,css,git,figma&perline=10" />
+<img src="https://skillicons.dev/icons?i=ts,js,react,svelte,electron,nodejs,swift,vite,css,git,figma&perline=11" alt="TypeScript, JavaScript, React, Svelte, Electron, Node.js, Swift, Vite, CSS, Git, Figma" />
 
-<br /><br />
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:7C5CFF,100:00C2FF&section=footer" />
+<sub>Lyon · [the-flux.app](https://the-flux.app)</sub>
